@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">เครื่องคำนวณ BMI</string>
+    <string name="weight_hint">กรอกน้ำหนัก (กก.)</string>
+    <string name="height_hint">กรอกส่วนสูง (ซม.)</string>
+    <string name="calculate">คำนวณ</string>
+    <string name="result">ผลลัพธ์:</string>
+    <string name="status">สถานะ:</string>
+    <string name="bmi_value">ค่าดัชนีมวลกาย (BMI):</string>
+    <string name="underweight">น้ำหนักน้อยเกินไป</string>
+    <string name="normal">ปกติ</string>
+    <string name="overweight">น้ำหนักเกิน</string>
+    <string name="obese">อ้วน</string>
+</resources>
